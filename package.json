@@ -1,0 +1,14 @@
+{
+  "name": "gear-circuit-factory",
+  "version": "1.0.0",
+  "description": "톱니바퀴(물리 동력) + 전기 회로(전력·자동화)를 연결해 7단계 산업을 키우는 브라우저 공장 경영 게임",
+  "private": true,
+  "scripts": {
+    "balance": "node test/balance.js",
+    "dom": "node test/dom.js",
+    "test": "node test/balance.js && node test/dom.js"
+  },
+  "devDependencies": {
+    "jsdom": "^24.0.0"
+  }
+}
